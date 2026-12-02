@@ -235,11 +235,11 @@ Foram aplicados os ajustes planejados a partir da primeira aplicação:
 
 | Informação | Primeira aplicação | Segunda aplicação |
 | --- | ---: | ---: |
-| Inscritos | não disponível | 16 (uma resposta duplicada) |
+| Inscritos | 20 (uma resposta duplicada) | 16 (uma resposta duplicada) |
 | Participantes presentes | 12 | 3 |
 | Respostas à avaliação | 6 | — |
 | Faixa etária / perfil | 60+; incluiu 1 acompanhante de ~20 anos | 60+ |
-| Contexto do público | Programa UniversIDADE, funcionários, ex-funcionários e aposentados (Unicamp) e comunidade | Programa UniversIDADE, funcionários, ex-funcionários e aposentados (Unicamp) |
+| Contexto do público | Programa UniversIDADE, funcionários, ex-funcionários e aposentados (Unicamp) e comunidade | Programa UniversIDADE, funcionários, ex-funcionários e aposentados (Unicamp) e comunidade |
 
 Os números de inscritos e presentes foram obtidos, respectivamente, pelo formulário de inscrição e pela contagem em sala. Como a avaliação da segunda aplicação teve baixa base (3 presentes), quaisquer conclusões sobre o público da segunda oficina são apenas indicativas e não devem ser generalizadas.
 
