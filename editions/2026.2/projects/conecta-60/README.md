@@ -175,7 +175,7 @@ Os materiais finais estão organizados em duas pastas do Google Drive, acessíve
 
 | Material | Finalidade e modo de uso | Arquivo ou link | Preparação / dependências |
 | --- | --- | --- | --- |
-| Slides finais (versão da 2ª aplicação) | Guiar toda a oficina: exposição inicial, dinâmicas e tópicos de verificação | [Pasta Drive — 2ª oficina](https://drive.google.com/drive/folders/10JWegK3kbCJWPoGK4WasTyCwDiTIzYYq?usp=sharing) (PDF da apresentação) | Projetor com som; layout e fontes já preparados para leitura à distância |
+| Slides e materiais da 1ª aplicação | Guiar toda a oficina: exposição inicial, dinâmicas e tópicos de verificação | [Pasta Drive — 2ª oficina](https://drive.google.com/drive/folders/10JWegK3kbCJWPoGK4WasTyCwDiTIzYYq?usp=sharing) | Projetor com som; layout e fontes já preparados para leitura à distância |
 | Slides e materiais da 1ª aplicação | Referência da versão inicial; reúne slides, formulário e demais materiais produzidos | [Pasta Drive — 1ª oficina](https://drive.google.com/drive/folders/1jCkI3gVlXxO1tKzW7kfrkjYpgMGVQNS2?usp=sharing) | Navegador; acesso por link (sem exigir conta) |
 | Formulário de inscrição e de feedback | Inscrição prévia do público e coleta de avaliação | Incluído nas pastas do Drive | Criar cópia/ajustar antes de cada aplicação |
 | Vídeo da 1ª aplicação | Registro audiovisual da oficina, útil para treinar novos facilitadores | [youtu.be/565nvjZvP5s](https://youtu.be/565nvjZvP5s) | Internet para assistir |
@@ -211,10 +211,10 @@ Um aprendizado importante surgiu nas dinâmicas: o grupo já desconfiava de golp
 - **Data ou período:** 19 de novembro de 2026 (quinta-feira), das ~10h às ~12h30
 - **Local/contexto:** sala FE12, Unicamp
 - **Público atendido:** pessoas 60+ (programa UniversIDADE, funcionários, ex-funcionários e aposentados)
-- **Número de participantes:** 16 inscritos (uma resposta duplicada), 3 presentes
+- **Número de participantes:** 16 respostas de inscrição (1 duplicada), portanto 15 inscritos únicos; 3 presentes
 - **Duração efetiva:** ~2h30
 
-A segunda aplicação manteve a mesma divulgação da primeira — envio por e-mail via secretaria e nos mesmos grupos —, na segunda vez com ainda mais antecedência. Apesar disso, a presença foi muito baixa (3 de 16 inscritos), o que a equipe atribui principalmente à **data escolhida**: uma quinta-feira de manhã, véspera de feriado, em contraste com a primeira oficina, realizada numa sexta-feira. Os três participantes que compareceram eram do público esperado (60+).
+A segunda aplicação manteve a mesma divulgação da primeira — envio por e-mail via secretaria e nos mesmos grupos —, na segunda vez com ainda mais antecedência. Apesar disso, a presença foi muito baixa (3 de 15 inscritos), o que a equipe atribui principalmente à **data escolhida**: uma quinta-feira de manhã, véspera de feriado, em contraste com a primeira oficina, realizada numa sexta-feira. Os três participantes que compareceram eram do público esperado (60+).
 
 Foram aplicados os ajustes planejados a partir da primeira aplicação:
 
@@ -235,7 +235,7 @@ Foram aplicados os ajustes planejados a partir da primeira aplicação:
 
 | Informação | Primeira aplicação | Segunda aplicação |
 | --- | ---: | ---: |
-| Inscritos | 20 (uma resposta duplicada) | 16 (uma resposta duplicada) |
+| Inscritos | 19 (20 respostas, 1 duplicada) | 15 (16 respostas, 1 duplicada) |
 | Participantes presentes | 12 | 3 |
 | Respostas à avaliação | 6 | — |
 | Faixa etária / perfil | 60+; incluiu 1 acompanhante de ~20 anos | 60+ |
@@ -264,7 +264,7 @@ Os números de inscritos e presentes foram obtidos, respectivamente, pelo formul
 | Duração e horário | Encerrou 12h15 (previsto 11h00) | Agilizar apresentações, reduzir dinâmicas, iniciar mais pontualmente | Começou ~10h; encerrou ~12h30 por reserva de terceiros, com cortes no final | O controle de tempo segue frágil; horário de início e reservas externas da sala são decisivos |
 | Condução das dinâmicas | Vários cenários, com discussões longas | Menos cenários, foco mais conceitual e um momento de reflexão | Ainda houve alongamento em alguns blocos | Reduzir cenários não basta; é preciso cronometrar cada bloco |
 | Conteúdo abordado | Foco em prevenção e uso malicioso de IA | Inclusão de verificação de sites (HTTPS, VirusTotal, Reclame Aqui), GOV.BR e demonstração de IA | Tópicos aplicados; nenhum participante conhecia os recursos | A ampliação de conteúdo foi implementada e teve boa recepção observada |
-| Presença / adesão | 12 presentes | Manter divulgação e aumentar antecedência | 16 inscritos, 3 presentes | A data e o turno influenciam mais a presença do que a antecedência da divulgação |
+| Presença / adesão | 12 presentes | Manter divulgação e aumentar antecedência | 15 inscritos, 3 presentes | A data e o turno influenciam mais a presença do que a antecedência da divulgação |
 
 ### Resultados, Limitações e Lições Aprendidas
 
@@ -280,7 +280,7 @@ Entre as **lições aprendidas**, destacam-se: confirmar previamente a reserva d
 
 | Evidência ou dificuldade identificada | Melhoria futura sugerida | Prioridade / condição necessária | Como verificar se funcionou |
 | --- | --- | --- | --- |
-| Baixa presença na segunda aplicação (3 de 16) | Escolher dia e turno com maior adesão do público, evitando vésperas de feriado e horários de aula | Depende do calendário acadêmico e dos parceiros de divulgação | Comparar número de presentes em relação aos inscritos |
+| Baixa presença na segunda aplicação (3 de 15) | Escolher dia e turno com maior adesão do público, evitando vésperas de feriado e horários de aula | Depende do calendário acadêmico e dos parceiros de divulgação | Comparar número de presentes em relação aos inscritos |
 | Conflito de reserva da sala FE12 com outro professor | Confirmar por escrito a reserva e o horário da sala, incluindo reservas de terceiros | Antes de cada aplicação | Duração efetiva compatível com o roteiro |
 | Atraso recorrente no cronograma | Iniciar pontualmente, designar um cronometrista e enxugar etapas previamente definidas | A cada aplicação | Horário real de início e término de cada bloco |
 | Avaliação limitada por baixa resposta | Aplicar um formulário curto dentro da própria sessão, com apoio dos monitores, e comparar antes/depois com instrumento padronizado | A cada aplicação; requer tempo dedicado no cronograma | Número de respostas por número de presentes e comparação pré/pós |
